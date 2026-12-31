@@ -1,4 +1,3 @@
-this is my first web project 
-team members
-student1snehal
-student2 vaibhavi
+this is my first project..
+team members- vaibhavi
+project name-internship allocation system
